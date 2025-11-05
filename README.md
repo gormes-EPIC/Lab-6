@@ -1,4 +1,4 @@
-# Lab 6: Writing Classes
+# Writing Classes
 ## Part 1: Gas Mileage Simulation
 
 Create a class `Automobile` with  the **private instance variables**:
